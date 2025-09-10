@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HowToPost",
+  "type": "object",
+  "properties": {
+    "post": {
+      "type": "string",
+      "description": "The full LinkedIn post text"
+    }
+  },
+  "required": ["post"]
+}
